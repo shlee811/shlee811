@@ -2,7 +2,7 @@
 ## 🎓 Education
 
 - Sangmyung University
-| Major in Big Data Convergence, Minor in Human AI Engineering
+| Major in Big Data Convergence, Minor in Human AI Engineering(2023.03~2027.02)
 
 ## 🤝 Activities
 
