@@ -3,8 +3,7 @@
 
 - Sangmyung University
 | Major in Big Data Convergence, Minor in Human AI Engineering(2023.03~2027.02)
-- Hyundai AutoEver Mobility SW School – 5th Cohort,
-| Web & App Track
+- Hyundai AutoEver Mobility SW School – 5th Cohort, Web & App Track
 ## 🤝 Activities
 
 - IT’s TIME (잇타), 10th Cohort | Backend Developer
