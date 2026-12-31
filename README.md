@@ -1,14 +1,13 @@
 -Backend Developer & DevOps
 ## 🎓 Education
 
-- Sangmyung University
-| Major in Big Data Convergence, Minor in Human AI Engineering(2023.03~2027.02)
-- Hyundai AutoEver Mobility SW School – 5th Cohort, Web & App Track
-## 🤝 Activities
-
-- IT’s TIME (잇타), 10th Cohort | Backend Developer
-- LIKELION Sangmyung University, 14th Cohort | Backend Developer
-- FT-ing | Sangmyung University FinTech Academic Club | Member
+- 상명대학교
+  - 빅데이터융합전공 / 휴먼AI공학 부전공 (2023.03 ~ 2027.02)
+- 현대오토에버 모빌리티 SW 스쿨 5기 | 웹/앱 트랙
+🤝 대외활동
+- IT’s TIME (잇타) 10기 | 백엔드 개발
+- 멋쟁이사자처럼 상명대학교 14기 | 백엔드 개발
+- FT-ing | 상명대학교 핀테크 학술동아리 | 부원
 
 ## 🛠️ Tech Stack
 
